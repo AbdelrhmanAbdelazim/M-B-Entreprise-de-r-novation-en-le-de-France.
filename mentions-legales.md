@@ -2,7 +2,7 @@
 layout: page
 title: "Mentions légales"
 seo_title: "Mentions légales | M&B Rénovation"
-description: "Mentions légales du site maison-mb.fr : éditeur M&B Rénovation (EI, SIRET 923 102 412 00015), directeur de publication, hébergeur GitHub Inc. et assurance décennale."
+description: "Mentions légales du site maison-mb.fr : éditeur M&B Rénovation (EI, SIRET 923 102 412 00015), directeur de publication, hébergeur GitHub Inc. et assurance professionnelle."
 permalink: /mentions-legales/
 ---
 {%- assign c = site.company -%}
@@ -28,7 +28,7 @@ Le site est hébergé par **GitHub Inc.** (service GitHub Pages), 88 Colin P Kel
 
 ## Assurance professionnelle
 
-{{ c.brand }} est assurée en **{{ c.insurance }}** auprès de **{{ c.insurer }}**, contrat n° **{{ c.insurance_contract }}**, couverture géographique : {{ c.insurance_coverage }}.
+{% if c.insurer != "" %}{{ c.brand }} est assurée en **{{ c.insurance }}** auprès de **{{ c.insurer }}**, contrat n° **{{ c.insurance_contract }}**, couverture géographique : {{ c.insurance_coverage }}.{% else %}{{ c.insurance_status }} Dès son émission, l'attestation à jour précisera l'assureur, le contrat, les activités couvertes et la couverture géographique, et cette page sera mise à jour.{% endif %}
 
 ## Médiateur de la consommation
 
@@ -41,3 +41,7 @@ L'ensemble des contenus de ce site (textes, photographies de chantiers, logo et 
 ## Données personnelles
 
 Le traitement des données personnelles est décrit dans notre [politique de confidentialité](/confidentialite/).
+
+## Mise à jour
+
+Page mise à jour le 13/12/2026 (mention d'assurance professionnelle).
