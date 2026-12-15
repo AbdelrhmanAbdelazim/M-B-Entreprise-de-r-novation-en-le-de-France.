@@ -48,7 +48,7 @@ La baignoire reste appréciée des familles. La douche à l'italienne gagne de l
 
 ## Un seul interlocuteur pour tout le chantier
 
-Chez M&B Rénovation, vous avez un seul interlocuteur pour la plomberie, l'électricité, l'étanchéité, le carrelage et les finitions, un devis clair et un chantier suivi du début à la fin. Assurance décennale et garanties professionnelles : l'attestation d'assurance est transmise avant la signature du devis.
+Chez M&B Rénovation, vous avez un seul interlocuteur pour la plomberie, l'électricité, l'étanchéité, le carrelage et les finitions, un devis clair et un chantier suivi du début à la fin. Assurance décennale et garanties professionnelles.
 
 **Un projet de salle de bain à Paris ou en Île-de-France ?** Envoyez-nous quelques photos sur WhatsApp au 07 53 30 65 59 : nous vous répondons par écrit sous 24h ouvrées.
 
