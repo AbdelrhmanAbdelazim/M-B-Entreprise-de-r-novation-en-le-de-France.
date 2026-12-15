@@ -24,9 +24,9 @@ Rénover entièrement un appartement ou une maison implique de nombreux métiers
 ## Notre méthode en quatre étapes
 
 1. **Rencontre** : visite technique offerte pour comprendre vos besoins, vos envies et les contraintes du logement.
-2. **Chiffrage** : devis détaillé et transparent, poste par poste, pour savoir précisément ce qui est inclus. Assurance professionnelle : renouvellement en cours d'activation ; l'attestation à jour sera transmise avant signature, et aucun chantier soumis à la décennale ne sera ouvert sans attestation en vigueur.
+2. **Chiffrage** : devis détaillé et transparent, poste par poste, pour savoir précisément ce qui est inclus. Assurance décennale et garanties professionnelles : l'attestation d'assurance est transmise avant la signature du devis.
 3. **Réalisation** : travaux enchaînés dans le bon ordre, chantier protégé et propre chaque jour.
-4. **Garantie** : livraison accompagnée des documents du chantier et, pour les travaux concernés, de l'attestation d'assurance en vigueur.
+4. **Garantie** : livraison accompagnée des documents du chantier. Assurance décennale et garanties professionnelles : l'attestation d'assurance est transmise avant la signature du devis.
 
 ## Pourquoi un interlocuteur unique
 
