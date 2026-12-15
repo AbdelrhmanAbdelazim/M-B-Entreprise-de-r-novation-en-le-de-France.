@@ -3,7 +3,7 @@ layout: page
 title: "L'entreprise"
 heading: "L'entreprise M&B Rénovation"
 seo_title: "L'entreprise M&B Rénovation – Identité légale et garanties"
-description: "Présentation de M&B Rénovation, entreprise de rénovation à Paris créée en 2023 : identité légale (EI, SIRET, RNE, TVA), assurance décennale et garanties professionnelles, attestation d'assurance transmise avant la signature du devis."
+description: "Présentation de M&B Rénovation, entreprise de rénovation à Paris créée en 2023 : identité légale (EI, SIRET, RNE, TVA), assurance décennale et garanties professionnelles."
 permalink: /entreprise/
 redirect_from:
   - /info/
@@ -13,7 +13,7 @@ image: /chantier-7.jpg
 
 **{{ c.brand }}** est une entreprise de rénovation intérieure tous corps d'état, créée le {{ c.founding_date_fr }} à Paris. Nous intervenons à **{{ c.area }}** : électricité, plomberie, plâtrerie, carrelage, sols, peinture, menuiserie et rénovation complète.
 
-Notre méthode : une visite technique offerte, un devis détaillé et transparent, un chantier protégé et nettoyé chaque jour, puis une livraison accompagnée des documents du chantier. **Assurance décennale et garanties professionnelles : l'attestation d'assurance est transmise avant la signature du devis.**
+Notre méthode : une visite technique offerte, un devis détaillé et transparent, un chantier protégé et nettoyé chaque jour, puis une livraison accompagnée des documents du chantier. **Assurance décennale et garanties professionnelles.**
 
 {% include webp-img.html key="chantier-7.jpg" alt="Pièce rénovée par M&B Rénovation à Paris : parquet neuf, murs repeints et placard intégré" sizes="(min-width: 820px) 740px, 92vw" %}
 
