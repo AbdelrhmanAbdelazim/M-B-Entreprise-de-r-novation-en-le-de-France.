@@ -27,7 +27,7 @@ permalink: /sous-traitance-renovation/
 - **Réponse sous 24h ouvrées** et **devis détaillé par lot sous 48h**.
 - **Compte rendu avec photos avant/après envoyé après chaque intervention.**
 - **Intervention rapide entre deux locataires.**
-- **Assurance {{ c.insurance }}** auprès de {{ c.insurer }}, contrat n° {{ c.insurance_contract }}.
+{% if c.insurer != "" %}- **Assurance {{ c.insurance }}** auprès de {{ c.insurer }}, contrat n° {{ c.insurance_contract }}.{% else %}- **Assurance professionnelle** : {{ c.insurance_status }}{% endif %}
 - **Documents administratifs et attestations transmis sur demande.**
 - **Entreprise** : {{ c.brand }} – {{ c.legal_name }} ({{ c.legal_form }}), SIRET {{ c.siret }}. Voir la page [entreprise](/entreprise/).
 
@@ -38,7 +38,7 @@ Pour une première réponse rapide, indiquez la commune, le type de bien, les lo
 - **WhatsApp** : [proposer un chantier en sous-traitance](https://wa.me/{{ c.phone_raw | remove: '+' }}?text={{ wa_st | uri_escape | replace: '&', '%26' }}){:target="_blank" rel="noopener"}
 - **E-mail** : [{{ c.email }}](mailto:{{ c.email }}?subject={{ mail_subject | uri_escape }})
 - **Téléphone** : [{{ c.phone }}](tel:{{ c.phone_raw }})
-- **Plaquette de présentation** : [télécharger le PDF](/plaquette.pdf){:target="_blank" rel="noopener"}
+- **Plaquette de présentation** (en cours d'actualisation ; la mention d'assurance ci-dessus fait foi) : [télécharger le PDF](/plaquette.pdf){:target="_blank" rel="noopener"}
 - **Photos de chantiers** : [nos réalisations](/realisations/)
 
 Vous êtes un particulier ? [Demander un devis rénovation](/services/renovation-complete/) : visite technique et devis détaillé offerts.
