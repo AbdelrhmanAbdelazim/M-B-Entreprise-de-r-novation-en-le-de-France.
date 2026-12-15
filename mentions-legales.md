@@ -28,7 +28,7 @@ Le site est hébergé par **GitHub Inc.** (service GitHub Pages), 88 Colin P Kel
 
 ## Assurance professionnelle
 
-{% if c.insurer != "" %}{{ c.brand }} est assurée en **{{ c.insurance }}** auprès de **{{ c.insurer }}**, contrat n° **{{ c.insurance_contract }}**, couverture géographique : {{ c.insurance_coverage }}.{% else %}{{ c.insurance_status }} Dès son émission, l'attestation à jour précisera l'assureur, le contrat, les activités couvertes et la couverture géographique, et cette page sera mise à jour.{% endif %}
+{% if c.insurer != "" %}{{ c.brand }} est assurée en **{{ c.insurance }}** auprès de **{{ c.insurer }}**, contrat n° **{{ c.insurance_contract }}**, couverture géographique : {{ c.insurance_coverage }}.{% else %}{{ c.insurance_status }}{% endif %}
 
 ## Médiateur de la consommation
 

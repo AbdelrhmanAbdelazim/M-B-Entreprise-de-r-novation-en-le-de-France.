@@ -57,7 +57,7 @@ Si vous habitez sur place, prévoyez une organisation pièce par pièce. Un chan
 
 ## Notre accompagnement
 
-M&B Rénovation rénove des appartements à Paris et en Île-de-France : électricité, plomberie, plâtrerie, carrelage, sols, peinture et menuiserie. Nous étudions votre projet, vous remettons un devis clair et détaillé, et suivons le chantier jusqu'à la dernière finition, Assurance professionnelle : renouvellement en cours d'activation ; l'attestation à jour sera transmise avant signature, et aucun chantier soumis à la décennale ne sera ouvert sans attestation en vigueur.
+M&B Rénovation rénove des appartements à Paris et en Île-de-France : électricité, plomberie, plâtrerie, carrelage, sols, peinture et menuiserie. Nous étudions votre projet, vous remettons un devis clair et détaillé, et suivons le chantier jusqu'à la dernière finition, Assurance décennale et garanties professionnelles : l'attestation d'assurance est transmise avant la signature du devis.
 
 **Vous préparez la rénovation d'un appartement ?** Écrivez-nous sur WhatsApp au 07 53 30 65 59 avec quelques photos : étude de projet offerte.
 
