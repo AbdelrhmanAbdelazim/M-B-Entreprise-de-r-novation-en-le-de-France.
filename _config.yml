@@ -107,6 +107,7 @@ tracking:
   google_ads_conversion: "AW-17790052421/glzaCMLkl5cdEMXQ-qJC"
   gtm_id: "GTM-W6RVMK3D"
   meta_pixel_id: "2581562265688064"
+  clarity_id: "zu36fpxzue"
 
 # TODO : code Google Search Console (méthode « balise HTML »),
 # uniquement la valeur de content="..."
