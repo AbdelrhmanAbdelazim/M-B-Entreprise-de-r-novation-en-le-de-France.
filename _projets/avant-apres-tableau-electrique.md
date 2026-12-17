@@ -4,9 +4,9 @@ layout: projet
 slug: avant-apres-tableau-electrique
 order: 7
 section: Avant / Après
-title: Avant / après remplacement d'un tableau électrique à Paris
-description: Avant / après remplacement d'un tableau électrique à Paris – M&B Rénovation
-alt: Avant / après remplacement d'un tableau électrique à Paris – M&B Rénovation
+title: Avant / après remplacement d'un tableau électrique en Île-de-France
+description: Avant / après remplacement d'un tableau électrique en Île-de-France – M&B Rénovation
+alt: Avant / après remplacement d'un tableau électrique en Île-de-France – M&B Rénovation
 image: /images/realisations/avant-apres-tableau-electrique.jpg
 permalink: /realisations/avant-apres-tableau-electrique/
 ---

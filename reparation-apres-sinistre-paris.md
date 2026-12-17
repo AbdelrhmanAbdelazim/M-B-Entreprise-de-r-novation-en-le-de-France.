@@ -3,7 +3,7 @@ layout: page
 title: "Réparation après sinistre"
 heading: "Remise en état après un dégât des eaux ou un sinistre en Île-de-France"
 seo_title: "Réparation après dégât des eaux ou sinistre en Île-de-France | M&B Rénovation"
-description: "Diagnostic documenté par photos et devis détaillé ligne par ligne pour la remise en état après sinistre, à Paris et dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
+description: "Diagnostic documenté par photos et devis détaillé ligne par ligne pour la remise en état après sinistre, dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
 permalink: /reparation-apres-sinistre-ile-de-france/
 redirect_from:
   - /reparation-apres-sinistre-paris/

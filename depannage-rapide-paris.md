@@ -1,9 +1,9 @@
 ---
 layout: page
 title: "Dépannage rapide 24h/24 et 7j/7"
-heading: "Dépannage rapide 24h/24 et 7j/7 à Paris et dans toute l'Île-de-France"
-seo_title: "Dépannage rapide 24h/24 et 7j/7 à Paris et dans toute l'Île-de-France | M&B Rénovation"
-description: "Fuite, panne électrique ou petit dégât urgent à Paris et dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95) ? Envoyez des photos sur WhatsApp : premier diagnostic, prix annoncé avant l'intervention. Dépannage disponible 24h/24 et 7j/7, jour et nuit, week-end compris."
+heading: "Dépannage rapide 24h/24 et 7j/7 dans toute l'Île-de-France"
+seo_title: "Dépannage rapide 24h/24 et 7j/7 dans toute l'Île-de-France | M&B Rénovation"
+description: "Fuite, panne électrique ou petit dégât urgent dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95) ? Envoyez des photos sur WhatsApp : premier diagnostic, prix annoncé avant l'intervention. Dépannage disponible 24h/24 et 7j/7, jour et nuit, week-end compris."
 permalink: /depannage-rapide-ile-de-france/
 redirect_from:
   - /depannage-rapide-paris/

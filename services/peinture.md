@@ -2,12 +2,12 @@
 layout: service
 title: "Peinture"
 service_name: "Peinture"
-heading: "Peinture intérieure à Paris"
-seo_title: "Peintre à Paris – Peinture intérieure et préparation des murs | M&B Rénovation"
-description: "Peinture intérieure à Paris et en Île-de-France : préparation des murs, enduits, peinture des murs et plafonds, laque des boiseries, papiers peints. Devis gratuit via WhatsApp."
+heading: "Peinture intérieure en Île-de-France"
+seo_title: "Peintre en Île-de-France – Peinture intérieure et préparation des murs | M&B Rénovation"
+description: "Peinture intérieure dans toute l'Île-de-France : préparation des murs, enduits, peinture des murs et plafonds, laque des boiseries, papiers peints. Devis gratuit via WhatsApp."
 permalink: /services/peinture/
 image: /chantier-9.jpg
-image_alt: "Murs et plafonds en préparation avant mise en peinture dans un appartement parisien, sols protégés par des bâches"
+image_alt: "Murs et plafonds en préparation avant mise en peinture dans un appartement en Île-de-France, sols protégés par des bâches"
 ---
 La peinture est la finition la plus visible d'une rénovation. Pourtant, la qualité du résultat se joue surtout avant la première couche. **M&B Rénovation** réalise vos travaux de peinture intérieure en accordant la plus grande attention à la préparation des supports.
 

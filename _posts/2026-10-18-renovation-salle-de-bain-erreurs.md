@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Rénovation de salle de bain en Île-de-France : 3 erreurs à éviter absolument"
-description: "Vous planifiez la rénovation de votre salle de bain à Paris ou en Île-de-France ? Découvrez les 3 erreurs majeures à éviter avant de commencer vos travaux avec M&B Rénovation."
-keywords: "rénovation salle de bain île-de-france, artisan second oeuvre paris, devis gratuit rénovation, M&B Rénovation"
+description: "Vous planifiez la rénovation de votre salle de bain en Île-de-France ? Découvrez les 3 erreurs majeures à éviter avant de commencer vos travaux avec M&B Rénovation."
+keywords: "rénovation salle de bain île-de-france, artisan second oeuvre île-de-france, devis gratuit rénovation, M&B Rénovation"
 date: 2026-10-18 00:00:00 +0100
 published: true
 ---

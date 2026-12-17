@@ -2,7 +2,7 @@
 layout: post
 title: "Plâtrerie et Peinture en Île-de-France : Sublimer vos espaces intérieurs"
 description: "Plâtrerie, pose de Placo BA13, enduits et peinture en Île-de-France : M&B Rénovation soigne la préparation des murs et les finitions de vos biens."
-keywords: "plâtrerie île-de-france, peinture intérieure paris, artisan placo enduit, M&B Rénovation"
+keywords: "plâtrerie île-de-france, peinture intérieure île-de-france, artisan placo enduit, M&B Rénovation"
 date: 2026-10-18 00:00:00 +0100
 published: true
 ---

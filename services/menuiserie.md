@@ -3,13 +3,13 @@ layout: service
 title: "Menuiserie"
 service_name: "Menuiserie"
 heading: "Menuiserie intérieure : pose de placards, rayonnages et portes"
-seo_title: "Menuiserie intérieure à Paris – Pose de placards, rayonnages et portes | M&B Rénovation"
-description: "Menuiserie intérieure à Paris et en Île-de-France : pose de placards, rayonnages et portes, habillages, plinthes et aménagements. Devis gratuit via WhatsApp."
+seo_title: "Menuiserie intérieure en Île-de-France – Pose de placards, rayonnages et portes | M&B Rénovation"
+description: "Menuiserie intérieure dans toute l'Île-de-France : pose de placards, rayonnages et portes, habillages, plinthes et aménagements. Devis gratuit via WhatsApp."
 permalink: /services/menuiserie/
 image: /chantier-10.jpg
-image_alt: "Placard à portes coulissantes posé dans une chambre rénovée à Paris"
+image_alt: "Placard à portes coulissantes posé dans une chambre rénovée en Île-de-France"
 ---
-À Paris, chaque mètre carré compte. Un placard bien conçu ou une porte bien choisie peut transformer l'usage d'une pièce. **M&B Rénovation** réalise vos aménagements de menuiserie intérieure, adaptés aux dimensions réelles de votre logement.
+En Île-de-France, chaque mètre carré compte. Un placard bien conçu ou une porte bien choisie peut transformer l'usage d'une pièce. **M&B Rénovation** réalise vos aménagements de menuiserie intérieure, adaptés aux dimensions réelles de votre logement.
 
 ## Nos réalisations en menuiserie
 

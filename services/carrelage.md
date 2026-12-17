@@ -2,12 +2,12 @@
 layout: service
 title: "Carrelage"
 service_name: "Carrelage"
-heading: "Carrelage à Paris et en Île-de-France"
-seo_title: "Carreleur à Paris – Sols, murs et faïence | M&B Rénovation"
-description: "Carrelage à Paris et en Île-de-France : sols et murs, grands formats, carreaux de ciment, faïence de salle de bains, crédence de cuisine. Devis gratuit via WhatsApp."
+heading: "Carrelage dans toute l'Île-de-France"
+seo_title: "Carreleur en Île-de-France – Sols, murs et faïence | M&B Rénovation"
+description: "Carrelage dans toute l'Île-de-France : sols et murs, grands formats, carreaux de ciment, faïence de salle de bains, crédence de cuisine. Devis gratuit via WhatsApp."
 permalink: /services/carrelage/
 image: /chantier-2.jpg
-image_alt: "Pose de carreaux de ciment à motifs autour d'un receveur de douche dans une salle de bains parisienne"
+image_alt: "Pose de carreaux de ciment à motifs autour d'un receveur de douche dans une salle de bains en Île-de-France"
 ---
 Le carrelage est un revêtement durable, à condition d'être posé sur un support sain et avec méthode. **M&B Rénovation** pose vos carrelages de sol et de murs, de la petite faïence aux grands formats.
 

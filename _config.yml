@@ -1,5 +1,5 @@
 title: "M&B Rénovation"
-description: "M&B Rénovation, entreprise de rénovation tous corps d'état à Paris et en Île-de-France : électricité, plomberie, plâtrerie, carrelage, sols, peinture, menuiserie. Visite technique offerte et devis détaillé gratuit sous 48h."
+description: "M&B Rénovation, entreprise de rénovation tous corps d'état dans toute l'Île-de-France : électricité, plomberie, plâtrerie, carrelage, sols, peinture, menuiserie. Visite technique offerte et devis détaillé gratuit sous 48h."
 url: "https://www.maison-mb.fr"
 baseurl: ""
 
@@ -85,7 +85,7 @@ company:
   insurance_status: "Assurance décennale et garanties professionnelles."
   founding_date: "2023-02-20"
   founding_date_fr: "20/02/2023"
-  area: "Paris et Île-de-France"
+  area: "toute l'Île-de-France"
   hours: "Dépannage 24h/24 et 7j/7 dans toute l'Île-de-France · Devis détaillé sous 48h"
   annuaire_url: "https://annuaire-entreprises.data.gouv.fr/entreprise/923102412"
   mediator: "CM2C – Centre de la Médiation de la Consommation de Conciliateurs de justice"

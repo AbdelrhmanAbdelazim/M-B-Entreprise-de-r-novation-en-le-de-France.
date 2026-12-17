@@ -1,9 +1,9 @@
 ---
 layout: page
 title: "Sous-traitance rénovation"
-heading: "Sous-traitance en rénovation intérieure à Paris et en Île-de-France"
-seo_title: "Sous-traitance rénovation à Paris et en Île-de-France | M&B Rénovation"
-description: "Professionnels du bâtiment : confiez vos lots de second œuvre ou une rénovation complète en sous-traitance à M&B Rénovation, à Paris et en Île-de-France."
+heading: "Sous-traitance en rénovation intérieure dans toute l'Île-de-France"
+seo_title: "Sous-traitance rénovation dans toute l'Île-de-France | M&B Rénovation"
+description: "Professionnels du bâtiment : confiez vos lots de second œuvre ou une rénovation complète en sous-traitance à M&B Rénovation, dans toute l'Île-de-France."
 permalink: /sous-traitance-renovation/
 ---
 {%- assign c = site.company -%}
@@ -27,8 +27,8 @@ permalink: /sous-traitance-renovation/
 - **Réponse sous 24h ouvrées** et **devis détaillé par lot sous 48h**.
 - **Compte rendu avec photos avant/après envoyé après chaque intervention.**
 - **Intervention rapide entre deux locataires.**
-{% if c.insurer != "" %}- **Assurance {{ c.insurance }}** auprès de {{ c.insurer }}, contrat n° {{ c.insurance_contract }}.{% else %}- {{ c.insurance_status }}{% endif %}
-- **Documents administratifs et attestations transmis sur demande.**
+- {{ c.insurance_status }}
+- **Documents administratifs transmis sur demande.**
 - **Entreprise** : {{ c.brand }} – {{ c.legal_name }} ({{ c.legal_form }}), SIRET {{ c.siret }}. Voir la page [entreprise](/entreprise/).
 
 ## Proposer un chantier

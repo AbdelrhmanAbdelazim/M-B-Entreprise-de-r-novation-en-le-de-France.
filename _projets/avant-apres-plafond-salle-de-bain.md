@@ -4,10 +4,10 @@ layout: projet
 slug: avant-apres-plafond-salle-de-bain
 order: 4
 section: Avant / Après
-title: Avant / après rénovation du plafond d'une salle de bain à Paris
-description: Avant / après rénovation du plafond d'une salle de bain à Paris – M&B
+title: Avant / après rénovation du plafond d'une salle de bain en Île-de-France
+description: Avant / après rénovation du plafond d'une salle de bain en Île-de-France – M&B
   Rénovation
-alt: Avant / après rénovation du plafond d'une salle de bain à Paris – M&B Rénovation
+alt: Avant / après rénovation du plafond d'une salle de bain en Île-de-France – M&B Rénovation
 image: /images/realisations/avant-apres-plafond-salle-de-bain.jpg
 permalink: /realisations/avant-apres-plafond-salle-de-bain/
 ---

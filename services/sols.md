@@ -2,12 +2,12 @@
 layout: service
 title: "Sols"
 service_name: "Revêtements de sols"
-heading: "Sols et parquets à Paris"
-seo_title: "Pose de parquet et de sols à Paris | M&B Rénovation"
-description: "Revêtements de sols à Paris et en Île-de-France : parquet massif, contrecollé ou stratifié, sols vinyles, ragréage, sous-couches acoustiques et plinthes. Devis gratuit via WhatsApp."
+heading: "Sols et parquets en Île-de-France"
+seo_title: "Pose de parquet et de sols en Île-de-France | M&B Rénovation"
+description: "Revêtements de sols dans toute l'Île-de-France : parquet massif, contrecollé ou stratifié, sols vinyles, ragréage, sous-couches acoustiques et plinthes. Devis gratuit via WhatsApp."
 permalink: /services/sols/
 image: /chantier-13.jpg
-image_alt: "Chambre rénovée à Paris avec un parquet neuf et des plinthes blanches posées par M&B Rénovation"
+image_alt: "Chambre rénovée en Île-de-France avec un parquet neuf et des plinthes blanches posées par M&B Rénovation"
 ---
 Le sol est la surface la plus sollicitée d'un logement. Il doit être confortable, résistant et adapté à chaque pièce. **M&B Rénovation** pose vos revêtements de sols et prépare le support pour un résultat durable.
 

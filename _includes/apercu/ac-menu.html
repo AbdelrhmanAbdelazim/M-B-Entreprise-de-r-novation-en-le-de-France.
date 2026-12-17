@@ -30,7 +30,7 @@
             <details>
                 <summary>Zones d’intervention</summary>
                 <div class="menu-subnav">
-                    <a href="/zones-intervention/" data-menu-close>Paris et Île-de-France</a>
+                    <a href="/zones-intervention/" data-menu-close>toute l'Île-de-France</a>
                     {% assign deps = site.departements | sort: "code" %}{% for dep in deps %}<a href="{{ dep.url }}" data-menu-close>{{ dep.nom }} ({{ dep.code }})</a>{% endfor %}
                 </div>
             </details>

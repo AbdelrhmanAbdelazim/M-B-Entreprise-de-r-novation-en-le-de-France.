@@ -2,12 +2,12 @@
 layout: service
 title: "Plomberie"
 service_name: "Plomberie"
-heading: "Plomberie et salles de bains à Paris"
-seo_title: "Plombier à Paris – Salles de bains et plomberie | M&B Rénovation"
-description: "Plomberie à Paris et en Île-de-France : création de salles de bains, douches à l'italienne, WC suspendus, alimentations et évacuations. Devis gratuit via WhatsApp."
+heading: "Plomberie et salles de bains en Île-de-France"
+seo_title: "Plombier en Île-de-France – Salles de bains et plomberie | M&B Rénovation"
+description: "Plomberie dans toute l'Île-de-France : création de salles de bains, douches à l'italienne, WC suspendus, alimentations et évacuations. Devis gratuit via WhatsApp."
 permalink: /services/plomberie/
 image: /chantier-6.jpg
-image_alt: "Salle de bains rénovée à Paris avec baignoire encastrée, paroi en verre et carrelage gris grand format"
+image_alt: "Salle de bains rénovée en Île-de-France avec baignoire encastrée, paroi en verre et carrelage gris grand format"
 ---
 Une fuite, une évacuation mal dimensionnée ou une salle de bains datée : la plomberie demande de la rigueur, car ses défauts se voient rarement tout de suite. **M&B Rénovation** prend en charge vos travaux de plomberie, du simple remplacement d'équipement à la création complète d'une salle de bains.
 

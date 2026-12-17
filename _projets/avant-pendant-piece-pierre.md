@@ -4,10 +4,10 @@ layout: projet
 slug: avant-pendant-piece-pierre
 order: 8
 section: Avant / Après
-title: Avant / pendant la rénovation d'une pièce en pierre apparente à Paris
-description: Avant / pendant la rénovation d'une pièce en pierre apparente à Paris
+title: Avant / pendant la rénovation d'une pièce en pierre apparente en Île-de-France
+description: Avant / pendant la rénovation d'une pièce en pierre apparente en Île-de-France
   – M&B Rénovation
-alt: Avant / pendant la rénovation d'une pièce en pierre apparente à Paris – M&B Rénovation
+alt: Avant / pendant la rénovation d'une pièce en pierre apparente en Île-de-France – M&B Rénovation
 image: /images/realisations/avant-pendant-piece-pierre.jpg
 permalink: /realisations/avant-pendant-piece-pierre/
 ---

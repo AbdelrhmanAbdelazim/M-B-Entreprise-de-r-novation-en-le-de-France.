@@ -1,9 +1,9 @@
 ---
 layout: page
 title: "Petits travaux"
-heading: "Petits travaux à Paris et dans toute l'Île-de-France"
+heading: "Petits travaux dans toute l'Île-de-France"
 seo_title: "Petits travaux et petites réparations en Île-de-France | M&B Rénovation"
-description: "Robinet, prise, joint, peinture, fixation : envoyez la ville et quelques photos, devis clair avant les travaux. Paris et toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
+description: "Robinet, prise, joint, peinture, fixation : envoyez la ville et quelques photos, devis clair avant les travaux. toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
 permalink: /petits-travaux-ile-de-france/
 redirect_from:
   - /petits-travaux-paris/

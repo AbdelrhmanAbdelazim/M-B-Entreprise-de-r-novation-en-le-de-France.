@@ -1,8 +1,8 @@
 ---
 layout: post
 title: "Rénovation d'appartement en Île-de-France : Guide complet pour vos travaux"
-description: "Vous avez un projet de rénovation d'appartement à Paris ou en Île-de-France ? M&B Rénovation vous accompagne de A à Z : plâtrerie, peinture, parquet et second œuvre."
-keywords: "rénovation appartement île-de-france, entreprise second oeuvre paris, artisan rénovation 91, M&B Rénovation"
+description: "Vous avez un projet de rénovation d'appartement en Île-de-France ? M&B Rénovation vous accompagne de A à Z : plâtrerie, peinture, parquet et second œuvre."
+keywords: "rénovation appartement île-de-france, entreprise second oeuvre île-de-france, artisan rénovation 91, M&B Rénovation"
 date: 2026-10-18 00:00:00 +0100
 published: true
 ---

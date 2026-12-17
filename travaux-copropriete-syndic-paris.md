@@ -3,7 +3,7 @@ layout: page
 title: "Copropriété, syndics et gardiens"
 heading: "Petits travaux récurrents en copropriété en Île-de-France"
 seo_title: "Petits travaux en copropriété en Île-de-France — syndics et gardiens | M&B Rénovation"
-description: "Parties communes, plomberie, électricité, peinture : petits travaux récurrents regroupés en un passage, devis clair et photos avant/après, à Paris et dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
+description: "Parties communes, plomberie, électricité, peinture : petits travaux récurrents regroupés en un passage, devis clair et photos avant/après, dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
 permalink: /travaux-copropriete-syndic-ile-de-france/
 redirect_from:
   - /travaux-copropriete-syndic-paris/
