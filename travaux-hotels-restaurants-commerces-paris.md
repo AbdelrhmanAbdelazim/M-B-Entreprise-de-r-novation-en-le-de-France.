@@ -1,10 +1,12 @@
 ---
 layout: page
 title: "Hôtels, restaurants et commerces"
-heading: "Petits travaux et remises en état pour hôtels, restaurants et commerces"
-seo_title: "Travaux pour hôtels, restaurants et commerces à Paris | M&B Rénovation"
-description: "Chambre immobilisée, réparation en restaurant, aménagement de commerce : intervention planifiée pour limiter la gêne, devis détaillé sous 48h."
-permalink: /travaux-hotels-restaurants-commerces-paris/
+heading: "Petits travaux et remises en état pour hôtels, restaurants et commerces en Île-de-France"
+seo_title: "Travaux pour hôtels, restaurants et commerces en Île-de-France | M&B Rénovation"
+description: "Chambre immobilisée, réparation en restaurant, aménagement de commerce : intervention planifiée pour limiter la gêne, devis détaillé sous 48h, à Paris et dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
+permalink: /travaux-hotels-restaurants-commerces-ile-de-france/
+redirect_from:
+  - /travaux-hotels-restaurants-commerces-paris/
 ---
 {%- assign c = site.company -%}
 
@@ -35,13 +37,17 @@ Votre budget est défini avant le démarrage, poste par poste, dans un devis dé
 Nous étudions avec vous ce qui peut être conservé, réparé ou réalisé dans une seconde phase. Un seul interlocuteur coordonne les corps d'état, ce qui limite les déplacements répétés, les reprises et les achats inutiles. Lorsque votre projet peut relever d'une aide à la rénovation, nous vous invitons à vérifier votre éligibilité avant la signature du devis ; les conditions et montants dépendent du dispositif et de votre situation.
 
 
+## Zone d'intervention
+
+Nous intervenons dans toute l'Île-de-France : Paris (75), Hauts-de-Seine (92), Seine-Saint-Denis (93), Val-de-Marne (94), Seine-et-Marne (77), Yvelines (78), Essonne (91) et Val-d'Oise (95). Envoyez-nous votre ville et quelques photos : nous vous répondons avec le premier créneau possible selon nos disponibilités.
+
 ## Pour qui intervenons-nous aussi ?
 
-- [Dépannage rapide](/depannage-rapide-paris/)
-- [Petits travaux](/petits-travaux-paris/)
-- [Remise en état entre locations](/remise-en-etat-location-paris/)
-- [Hôtels, restaurants et commerces](/travaux-hotels-restaurants-commerces-paris/)
-- [Copropriété, syndics et gardiens](/travaux-copropriete-syndic-paris/)
-- [Réparation après sinistre](/reparation-apres-sinistre-paris/)
+- [Dépannage rapide](/depannage-rapide-ile-de-france/)
+- [Petits travaux](/petits-travaux-ile-de-france/)
+- [Remise en état entre locations](/remise-en-etat-location-ile-de-france/)
+- [Hôtels, restaurants et commerces](/travaux-hotels-restaurants-commerces-ile-de-france/)
+- [Copropriété, syndics et gardiens](/travaux-copropriete-syndic-ile-de-france/)
+- [Réparation après sinistre](/reparation-apres-sinistre-ile-de-france/)
 - [Rénovation complète](/services/renovation-complete/) · [Zones d'intervention](/zones-intervention/) · [Nos réalisations](/realisations/)
 
