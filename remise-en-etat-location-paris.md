@@ -3,7 +3,7 @@ layout: page
 title: "Remise en état entre locations"
 heading: "Remise en état de logement entre deux locations en Île-de-France"
 seo_title: "Remise en état entre deux locations en Île-de-France | M&B Rénovation"
-description: "Agences et gestionnaires : peinture, sols, plomberie, électricité entre deux locataires. Visite offerte, devis détaillé sous 48h, un seul interlocuteur, à Paris et dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
+description: "Agences et gestionnaires : peinture, sols, plomberie, électricité entre deux locataires. Visite offerte, devis détaillé sous 48h, un seul interlocuteur, dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
 permalink: /remise-en-etat-location-ile-de-france/
 redirect_from:
   - /remise-en-etat-location-paris/

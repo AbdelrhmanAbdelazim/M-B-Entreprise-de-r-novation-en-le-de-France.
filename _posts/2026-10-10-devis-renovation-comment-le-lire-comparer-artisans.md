@@ -21,9 +21,9 @@ Un devis sérieux indique clairement :
 
 Vous pouvez vérifier ces informations gratuitement sur l'annuaire officiel des entreprises.
 
-## 2. Exiger l'attestation d'assurance décennale
+## 2. Vérifier l'assurance
 
-Pour la plupart des travaux de rénovation, l'artisan doit être couvert par une **assurance décennale**. Le devis doit mentionner l'assureur et la zone couverte. N'hésitez pas à demander l'attestation : un professionnel sérieux vous la fournit sans difficulté.
+Assurance décennale et garanties professionnelles.
 
 ## 3. Lire le détail des postes
 
@@ -60,6 +60,6 @@ Un devis très bas peut cacher des postes oubliés qui réapparaîtront plus tar
 
 Chez M&B Rénovation, chaque devis est détaillé poste par poste, sans coût caché. Assurance décennale et garanties professionnelles. Nous adhérons à un médiateur de la consommation. Vous savez exactement ce qui est prévu, à quel prix et dans quel délai.
 
-**Besoin d'un devis clair pour votre projet à Paris ou en Île-de-France ?** Envoyez-nous vos photos sur WhatsApp au 07 53 30 65 59 : réponse écrite sous 24h ouvrées.
+**Besoin d'un devis clair pour votre projet en Île-de-France ?** Envoyez-nous vos photos sur WhatsApp au 07 53 30 65 59 : réponse écrite sous 24h ouvrées.
 
 [Demander un devis gratuit](/#contact){:data-contact-type="devis"} · [Appeler le +33 7 53 30 65 59](tel:+33753306559)

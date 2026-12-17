@@ -4,9 +4,9 @@ layout: projet
 slug: chantier-couloir-parquet
 order: 14
 section: Sur le chantier
-title: Chantier de couloir repeint et parquet posé à Paris
-description: Chantier de couloir repeint et parquet posé à Paris – M&B Rénovation
-alt: Chantier de couloir repeint et parquet posé à Paris – M&B Rénovation
+title: Chantier de couloir repeint et parquet posé en Île-de-France
+description: Chantier de couloir repeint et parquet posé en Île-de-France – M&B Rénovation
+alt: Chantier de couloir repeint et parquet posé en Île-de-France – M&B Rénovation
 image: /images/realisations/chantier-couloir-parquet.jpg
 permalink: /realisations/chantier-couloir-parquet/
 ---

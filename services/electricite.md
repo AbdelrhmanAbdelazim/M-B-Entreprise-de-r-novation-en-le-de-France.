@@ -2,12 +2,12 @@
 layout: service
 title: "Électricité"
 service_name: "Électricité"
-heading: "Électricité à Paris et en Île-de-France"
-seo_title: "Électricien à Paris – Rénovation et mise aux normes | M&B Rénovation"
-description: "Électricité à Paris et en Île-de-France : rénovation de l'installation, mise aux normes NF C 15-100, tableau, prises, éclairage et VMC. Devis gratuit via WhatsApp."
+heading: "Électricité dans toute l'Île-de-France"
+seo_title: "Électricien en Île-de-France – Rénovation et mise aux normes | M&B Rénovation"
+description: "Électricité dans toute l'Île-de-France : rénovation de l'installation, mise aux normes NF C 15-100, tableau, prises, éclairage et VMC. Devis gratuit via WhatsApp."
 permalink: /services/electricite/
 image: /chantier-4.jpg
-image_alt: "Pièce en cours de rénovation électrique à Paris : gaines passées au plafond avant la pose des plaques"
+image_alt: "Pièce en cours de rénovation électrique en Île-de-France : gaines passées au plafond avant la pose des plaques"
 ---
 Dans un logement ancien, l'installation électrique est souvent le premier poste à reprendre. Prises insuffisantes, tableau vétuste, absence de terre ou de protection différentielle : ces défauts limitent votre confort et peuvent présenter un risque. **M&B Rénovation** reprend votre électricité de façon partielle ou complète, en suivant la norme **NF C 15-100**.
 

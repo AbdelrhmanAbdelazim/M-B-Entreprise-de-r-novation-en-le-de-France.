@@ -4,9 +4,9 @@ layout: projet
 slug: chantier-plafonds-electricite
 order: 25
 section: Sur le chantier
-title: Chantier de plafonds et d'électricité à Paris
-description: Chantier de plafonds et d'électricité à Paris – M&B Rénovation
-alt: Chantier de plafonds et d'électricité à Paris – M&B Rénovation
+title: Chantier de plafonds et d'électricité en Île-de-France
+description: Chantier de plafonds et d'électricité en Île-de-France – M&B Rénovation
+alt: Chantier de plafonds et d'électricité en Île-de-France – M&B Rénovation
 image: /images/realisations/chantier-plafonds-electricite.jpg
 permalink: /realisations/chantier-plafonds-electricite/
 ---

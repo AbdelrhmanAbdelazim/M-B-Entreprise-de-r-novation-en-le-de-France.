@@ -44,7 +44,7 @@ hero:
   btn: "Demander un devis gratuit"
   ghost: "Voir nos réalisations"
   scroll: "Découvrir"
-  img: { key: "chantier-10.jpg", alt: "Chambre rénovée par M&B Rénovation à Paris : parquet neuf, murs blancs et placard sur mesure" }
+  img: { key: "chantier-10.jpg", alt: "Chambre rénovée par M&B Rénovation en Île-de-France : parquet neuf, murs blancs et placard sur mesure" }
 stats:
   - { n: "48h", l: "Devis Détaillé Gratuit" }
   - { n: "24h", l: "Réponse à Votre Demande" }
@@ -66,7 +66,7 @@ portfolio:
   eyebrow: "Portfolio"
   title: "Pièces Rénovées"
   items:
-    - { key: "chantier-7.jpg", alt: "Pièce de vie entièrement rénovée à Paris : parquet, peinture et placard intégré", h: "Espaces de Vie", s: "Rénovation Complète" }
+    - { key: "chantier-7.jpg", alt: "Pièce de vie entièrement rénovée en Île-de-France : parquet, peinture et placard intégré", h: "Espaces de Vie", s: "Rénovation Complète" }
     - { key: "chantier-13.jpg", alt: "Finitions soignées : parquet et plinthes posés dans une chambre rénovée", h: "Finitions", s: "Détail & Précision" }
     - { key: "chantier-6.jpg", alt: "Salle de bains rénovée avec baignoire encastrée et paroi vitrée", h: "Salles de Bains", s: "Design & Bien-être" }
 chantiers:
@@ -83,19 +83,19 @@ chantiers:
     - { key: "chantier-8.jpg", alt: "Plafond et moulures d'un appartement ancien en cours de restauration", h: "Restauration de l'Ancien", s: "Respect du Patrimoine" }
     - { key: "chantier-10.jpg", alt: "Chambre rénovée avec placard coulissant sur mesure et parquet", h: "Chambre Rénovée", s: "Placard & Parquet" }
     - { key: "chantier-12.jpg", alt: "Murs ratissés et poncés avant peinture, sols protégés", h: "Ratissage & Ponçage", s: "Préparation Zéro Défaut" }
-    - { key: "chantier-13.jpg", alt: "Pièce rénovée à Paris : parquet posé et finitions des murs", h: "Finitions", s: "Parquet & Murs" }
+    - { key: "chantier-13.jpg", alt: "Pièce rénovée en Île-de-France : parquet posé et finitions des murs", h: "Finitions", s: "Parquet & Murs" }
 realisations:
   eyebrow: "Avant / Après"
   title: "Nos réalisations"
-  intro: "Avant / après, réalisations terminées et coulisses de nos chantiers à Paris et en Île-de-France."
+  intro: "Avant / après, réalisations terminées et coulisses de nos chantiers dans toute l'Île-de-France."
   cta: "Voir toutes nos réalisations"
   items:
-    - { key: "realisations/avant-apres-tableau-electrique.jpg", alt: "Avant / après remplacement d'un tableau électrique à Paris – M&B Rénovation" }
-    - { key: "realisations/realisation-bibliotheques-sur-mesure.jpg", alt: "Bibliothèques sur mesure avec éclairage intégré à Paris – M&B Rénovation" }
-    - { key: "realisations/avant-apres-douche.jpg", alt: "Avant / après rénovation d'une douche à Paris – M&B Rénovation" }
-    - { key: "realisations/avant-apres-plafond-salle-de-bain.jpg", alt: "Avant / après rénovation du plafond d'une salle de bain à Paris – M&B Rénovation" }
-    - { key: "realisations/chantier-moulures-cache-radiateurs.jpg", alt: "Chantier de moulures et cache-radiateurs à Paris – M&B Rénovation" }
-    - { key: "realisations/equipe-sur-le-chantier.jpg", alt: "L'artisan M&B Rénovation sur un chantier à Paris, pièce protégée avant travaux" }
+    - { key: "realisations/avant-apres-tableau-electrique.jpg", alt: "Avant / après remplacement d'un tableau électrique en Île-de-France – M&B Rénovation" }
+    - { key: "realisations/realisation-bibliotheques-sur-mesure.jpg", alt: "Bibliothèques sur mesure avec éclairage intégré en Île-de-France – M&B Rénovation" }
+    - { key: "realisations/avant-apres-douche.jpg", alt: "Avant / après rénovation d'une douche en Île-de-France – M&B Rénovation" }
+    - { key: "realisations/avant-apres-plafond-salle-de-bain.jpg", alt: "Avant / après rénovation du plafond d'une salle de bain en Île-de-France – M&B Rénovation" }
+    - { key: "realisations/chantier-moulures-cache-radiateurs.jpg", alt: "Chantier de moulures et cache-radiateurs en Île-de-France – M&B Rénovation" }
+    - { key: "realisations/equipe-sur-le-chantier.jpg", alt: "L'artisan M&B Rénovation sur un chantier en Île-de-France, pièce protégée avant travaux" }
 processus:
   eyebrow: "Méthodologie"
   title1: "Votre Sérénité,"

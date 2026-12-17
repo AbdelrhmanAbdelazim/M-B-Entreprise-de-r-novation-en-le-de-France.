@@ -4,9 +4,9 @@ layout: projet
 slug: chantier-placard-vert
 order: 23
 section: Sur le chantier
-title: Chantier de placard sur mesure peint en vert à Paris
-description: Chantier de placard sur mesure peint en vert à Paris – M&B Rénovation
-alt: Chantier de placard sur mesure peint en vert à Paris – M&B Rénovation
+title: Chantier de placard sur mesure peint en vert en Île-de-France
+description: Chantier de placard sur mesure peint en vert en Île-de-France – M&B Rénovation
+alt: Chantier de placard sur mesure peint en vert en Île-de-France – M&B Rénovation
 image: /images/realisations/chantier-placard-vert.jpg
 permalink: /realisations/chantier-placard-vert/
 ---

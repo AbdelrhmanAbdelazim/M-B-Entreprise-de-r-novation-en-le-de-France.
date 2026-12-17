@@ -3,7 +3,7 @@ layout: page
 title: "Hôtels, restaurants et commerces"
 heading: "Petits travaux et remises en état pour hôtels, restaurants et commerces en Île-de-France"
 seo_title: "Travaux pour hôtels, restaurants et commerces en Île-de-France | M&B Rénovation"
-description: "Chambre immobilisée, réparation en restaurant, aménagement de commerce : intervention planifiée pour limiter la gêne, devis détaillé sous 48h, à Paris et dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
+description: "Chambre immobilisée, réparation en restaurant, aménagement de commerce : intervention planifiée pour limiter la gêne, devis détaillé sous 48h, dans toute l'Île-de-France (75, 92, 93, 94, 77, 78, 91, 95)."
 permalink: /travaux-hotels-restaurants-commerces-ile-de-france/
 redirect_from:
   - /travaux-hotels-restaurants-commerces-paris/

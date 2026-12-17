@@ -3,7 +3,7 @@ layout: page
 title: "Zones d'intervention"
 heading: "Nos zones d'intervention en Île-de-France"
 seo_title: "Zones d'intervention – Rénovation en Île-de-France | M&B Rénovation"
-description: "Villes où M&B Rénovation intervient pour vos travaux de rénovation : Paris, Hauts-de-Seine, Val-de-Marne, Seine-Saint-Denis et toute l'Île-de-France."
+description: "Villes où M&B Rénovation intervient pour vos travaux de rénovation dans toute l'Île-de-France : Paris (75), Hauts-de-Seine (92), Seine-Saint-Denis (93), Val-de-Marne (94), Seine-et-Marne (77), Yvelines (78), Essonne (91) et Val-d'Oise (95)."
 permalink: /zones-intervention/
 ---
 **M&B Rénovation** est basée à Paris 12e et intervient dans toute l'Île-de-France : Paris, Hauts-de-Seine, Seine-Saint-Denis, Val-de-Marne, Yvelines, Essonne, Seine-et-Marne et Val-d'Oise. Voici les villes pour lesquelles nous détaillons nos services.

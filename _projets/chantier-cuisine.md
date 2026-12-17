@@ -4,9 +4,9 @@ layout: projet
 slug: chantier-cuisine
 order: 18
 section: Sur le chantier
-title: Chantier de rénovation d'une cuisine à Paris
-description: Chantier de rénovation d'une cuisine à Paris – M&B Rénovation
-alt: Chantier de rénovation d'une cuisine à Paris – M&B Rénovation
+title: Chantier de rénovation d'une cuisine en Île-de-France
+description: Chantier de rénovation d'une cuisine en Île-de-France – M&B Rénovation
+alt: Chantier de rénovation d'une cuisine en Île-de-France – M&B Rénovation
 image: /images/realisations/chantier-cuisine.jpg
 permalink: /realisations/chantier-cuisine/
 ---

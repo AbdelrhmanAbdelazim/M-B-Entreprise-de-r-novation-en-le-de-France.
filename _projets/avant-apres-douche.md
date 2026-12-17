@@ -4,9 +4,9 @@ layout: projet
 slug: avant-apres-douche
 order: 3
 section: Avant / Après
-title: Avant / après rénovation d'une douche à Paris
-description: Avant / après rénovation d'une douche à Paris – M&B Rénovation
-alt: Avant / après rénovation d'une douche à Paris – M&B Rénovation
+title: Avant / après rénovation d'une douche en Île-de-France
+description: Avant / après rénovation d'une douche en Île-de-France – M&B Rénovation
+alt: Avant / après rénovation d'une douche en Île-de-France – M&B Rénovation
 image: /images/realisations/avant-apres-douche.jpg
 permalink: /realisations/avant-apres-douche/
 ---

@@ -4,9 +4,9 @@ layout: projet
 slug: realisation-amenagement-showroom
 order: 9
 section: Réalisations
-title: Aménagement et peinture d'un showroom à Paris
-description: Aménagement et peinture d'un showroom à Paris – M&B Rénovation
-alt: Aménagement et peinture d'un showroom à Paris – M&B Rénovation
+title: Aménagement et peinture d'un showroom en Île-de-France
+description: Aménagement et peinture d'un showroom en Île-de-France – M&B Rénovation
+alt: Aménagement et peinture d'un showroom en Île-de-France – M&B Rénovation
 image: /images/realisations/realisation-amenagement-showroom.jpg
 permalink: /realisations/realisation-amenagement-showroom/
 ---

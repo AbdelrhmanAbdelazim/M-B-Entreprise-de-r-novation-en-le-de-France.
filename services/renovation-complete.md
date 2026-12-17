@@ -2,12 +2,12 @@
 layout: service
 title: "Rénovation complète"
 service_name: "Rénovation complète"
-heading: "Rénovation complète à Paris et en Île-de-France"
-seo_title: "Rénovation complète d'appartement à Paris – Tous corps d'état | M&B Rénovation"
-description: "Rénovation complète d'appartement ou de maison à Paris et en Île-de-France, tous corps d'état : un interlocuteur unique, visite offerte et devis détaillé gratuit sous 48h."
+heading: "Rénovation complète dans toute l'Île-de-France"
+seo_title: "Rénovation complète d'appartement en Île-de-France – Tous corps d'état | M&B Rénovation"
+description: "Rénovation complète d'appartement ou de maison dans toute l'Île-de-France, tous corps d'état : un interlocuteur unique, visite offerte et devis détaillé gratuit sous 48h."
 permalink: /services/renovation-complete/
 image: /chantier-7.jpg
-image_alt: "Appartement parisien entièrement rénové : parquet neuf, murs repeints et placard sur mesure"
+image_alt: "Appartement entièrement rénové en Île-de-France : parquet neuf, murs repeints et placard sur mesure"
 ---
 Rénover entièrement un appartement ou une maison implique de nombreux métiers et un ordre précis d'intervention. **M&B Rénovation** coordonne l'ensemble des travaux tous corps d'état : vous avez un seul interlocuteur, de la première visite à la remise des clés.
 

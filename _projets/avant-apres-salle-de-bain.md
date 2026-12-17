@@ -4,9 +4,9 @@ layout: projet
 slug: avant-apres-salle-de-bain
 order: 5
 section: Avant / Après
-title: Avant / après rénovation d'une salle de bain à Paris
-description: Avant / après rénovation d'une salle de bain à Paris – M&B Rénovation
-alt: Avant / après rénovation d'une salle de bain à Paris – M&B Rénovation
+title: Avant / après rénovation d'une salle de bain en Île-de-France
+description: Avant / après rénovation d'une salle de bain en Île-de-France – M&B Rénovation
+alt: Avant / après rénovation d'une salle de bain en Île-de-France – M&B Rénovation
 image: /images/realisations/avant-apres-salle-de-bain.jpg
 permalink: /realisations/avant-apres-salle-de-bain/
 ---

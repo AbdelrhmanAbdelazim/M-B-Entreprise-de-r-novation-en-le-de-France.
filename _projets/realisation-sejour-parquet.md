@@ -4,9 +4,9 @@ layout: projet
 slug: realisation-sejour-parquet
 order: 12
 section: Réalisations
-title: Séjour rénové avec parquet neuf à Paris
-description: Séjour rénové avec parquet neuf à Paris – M&B Rénovation
-alt: Séjour rénové avec parquet neuf à Paris – M&B Rénovation
+title: Séjour rénové avec parquet neuf en Île-de-France
+description: Séjour rénové avec parquet neuf en Île-de-France – M&B Rénovation
+alt: Séjour rénové avec parquet neuf en Île-de-France – M&B Rénovation
 image: /images/realisations/realisation-sejour-parquet.jpg
 permalink: /realisations/realisation-sejour-parquet/
 ---

@@ -4,9 +4,9 @@ layout: projet
 slug: chantier-tete-de-lit
 order: 26
 section: Sur le chantier
-title: Chantier de tête de lit sur mesure à Paris
-description: Chantier de tête de lit sur mesure à Paris – M&B Rénovation
-alt: Chantier de tête de lit sur mesure à Paris – M&B Rénovation
+title: Chantier de tête de lit sur mesure en Île-de-France
+description: Chantier de tête de lit sur mesure en Île-de-France – M&B Rénovation
+alt: Chantier de tête de lit sur mesure en Île-de-France – M&B Rénovation
 image: /images/realisations/chantier-tete-de-lit.jpg
 permalink: /realisations/chantier-tete-de-lit/
 ---

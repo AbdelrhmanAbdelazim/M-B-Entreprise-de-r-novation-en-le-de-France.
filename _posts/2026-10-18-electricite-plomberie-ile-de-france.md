@@ -2,7 +2,7 @@
 layout: post
 title: "Électricité et Plomberie en Île-de-France : Les normes et la sécurité"
 description: "Mise aux normes électriques NF C 15-100, reprise de plomberie et réseaux en Île-de-France. Faites confiance à l'expertise de M&B Rénovation."
-keywords: "électricité île-de-france, plomberie rénovation paris, norme NF C 15-100, M&B Rénovation"
+keywords: "électricité île-de-france, plomberie rénovation île-de-france, norme NF C 15-100, M&B Rénovation"
 date: 2026-10-18 00:00:00 +0100
 published: true
 ---
