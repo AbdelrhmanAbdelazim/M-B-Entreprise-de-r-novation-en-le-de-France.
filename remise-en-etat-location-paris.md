@@ -1,0 +1,42 @@
+---
+layout: page
+title: "Remise en état entre locations"
+heading: "Remise en état de logement entre deux locations"
+seo_title: "Remise en état entre deux locations à Paris | M&B Rénovation"
+description: "Agences et gestionnaires : peinture, sols, plomberie, électricité entre deux locataires. Visite offerte, devis détaillé sous 48h, un seul interlocuteur."
+permalink: /remise-en-etat-location-paris/
+---
+{%- assign c = site.company -%}
+
+Nous aidons les agences et gestionnaires à remettre un logement en état entre deux locations : peinture, sols, plomberie, électricité et petites réparations, avec photos avant le démarrage et à la livraison, et un seul interlocuteur du devis à la réception.
+
+<p><a class="btn-cta" href="https://wa.me/{{ c.phone_raw | remove: '+' }}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>&nbsp; Écrire sur WhatsApp</a> <a class="btn-cta" href="https://tally.so/r/jeMQ44?utm_source=site&utm_medium=page&utm_campaign=remise-location" target="_blank" rel="noopener">Demander un devis</a></p>
+
+Visite technique offerte, devis gratuit et détaillé sous 48h, un seul interlocuteur. Assurance décennale et garanties professionnelles.
+
+## Pour les agences et gestionnaires
+
+- Remise en état complète ou partielle entre deux locataires.
+- Peinture, sols, plomberie, électricité, carrelage, menuiserie.
+- Devis détaillé sous 48h, planning annoncé avant le démarrage.
+- Compte rendu photos à la livraison, prêt à transmettre au propriétaire.
+
+## Payez au rythme de l'avancement de votre chantier
+
+Votre budget est défini avant le démarrage, poste par poste, dans un devis détaillé. Le règlement peut être échelonné selon l'avancement réel des travaux : un acompte à la commande, des paiements intermédiaires aux étapes prévues au devis, puis le solde à la réception. Vous suivez ainsi ce qui est réalisé avant chaque règlement, sans mauvaise surprise.
+
+## Réduire le coût sans réduire la qualité
+
+Nous étudions avec vous ce qui peut être conservé, réparé ou réalisé dans une seconde phase. Un seul interlocuteur coordonne les corps d'état, ce qui limite les déplacements répétés, les reprises et les achats inutiles. Lorsque votre projet peut relever d'une aide à la rénovation, nous vous invitons à vérifier votre éligibilité avant la signature du devis ; les conditions et montants dépendent du dispositif et de votre situation.
+
+
+## Pour qui intervenons-nous aussi ?
+
+- [Dépannage rapide](/depannage-rapide-paris/)
+- [Petits travaux](/petits-travaux-paris/)
+- [Remise en état entre locations](/remise-en-etat-location-paris/)
+- [Hôtels, restaurants et commerces](/travaux-hotels-restaurants-commerces-paris/)
+- [Copropriété, syndics et gardiens](/travaux-copropriete-syndic-paris/)
+- [Réparation après sinistre](/reparation-apres-sinistre-paris/)
+- [Rénovation complète](/services/renovation-complete/) · [Zones d'intervention](/zones-intervention/) · [Nos réalisations](/realisations/)
+

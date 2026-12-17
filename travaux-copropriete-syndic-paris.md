@@ -1,0 +1,42 @@
+---
+layout: page
+title: "Copropriété, syndics et gardiens"
+heading: "Petits travaux récurrents en copropriété"
+seo_title: "Petits travaux en copropriété à Paris — syndics et gardiens | M&B Rénovation"
+description: "Parties communes, plomberie, électricité, peinture : petits travaux récurrents regroupés en un passage, devis clair et photos avant/après."
+permalink: /travaux-copropriete-syndic-paris/
+---
+{%- assign c = site.company -%}
+
+Envoyez-nous votre liste de petits travaux en attente : nous proposons un passage groupé pour limiter les déplacements, avec devis clair avant intervention et compte rendu photos pour le syndic et le conseil syndical.
+
+<p><a class="btn-cta" href="https://wa.me/{{ c.phone_raw | remove: '+' }}" target="_blank" rel="noopener"><i class="fa-brands fa-whatsapp"></i>&nbsp; Écrire sur WhatsApp</a> <a class="btn-cta" href="https://tally.so/r/jeMQ44?utm_source=site&utm_medium=page&utm_campaign=copropriete" target="_blank" rel="noopener">Demander un devis</a></p>
+
+Visite technique offerte, devis gratuit et détaillé sous 48h, un seul interlocuteur. Assurance décennale et garanties professionnelles.
+
+## Ce que nous regroupons en un passage
+
+- Parties communes : peinture, sols, menuiserie, éclairage.
+- Plomberie et électricité des communs et des logements.
+- Petites réparations récurrentes signalées par le gardien.
+- Devis clair avant intervention, photos avant et après.
+
+## Payez au rythme de l'avancement de votre chantier
+
+Votre budget est défini avant le démarrage, poste par poste, dans un devis détaillé. Le règlement peut être échelonné selon l'avancement réel des travaux : un acompte à la commande, des paiements intermédiaires aux étapes prévues au devis, puis le solde à la réception. Vous suivez ainsi ce qui est réalisé avant chaque règlement, sans mauvaise surprise.
+
+## Réduire le coût sans réduire la qualité
+
+Nous étudions avec vous ce qui peut être conservé, réparé ou réalisé dans une seconde phase. Un seul interlocuteur coordonne les corps d'état, ce qui limite les déplacements répétés, les reprises et les achats inutiles. Lorsque votre projet peut relever d'une aide à la rénovation, nous vous invitons à vérifier votre éligibilité avant la signature du devis ; les conditions et montants dépendent du dispositif et de votre situation.
+
+
+## Pour qui intervenons-nous aussi ?
+
+- [Dépannage rapide](/depannage-rapide-paris/)
+- [Petits travaux](/petits-travaux-paris/)
+- [Remise en état entre locations](/remise-en-etat-location-paris/)
+- [Hôtels, restaurants et commerces](/travaux-hotels-restaurants-commerces-paris/)
+- [Copropriété, syndics et gardiens](/travaux-copropriete-syndic-paris/)
+- [Réparation après sinistre](/reparation-apres-sinistre-paris/)
+- [Rénovation complète](/services/renovation-complete/) · [Zones d'intervention](/zones-intervention/) · [Nos réalisations](/realisations/)
+
