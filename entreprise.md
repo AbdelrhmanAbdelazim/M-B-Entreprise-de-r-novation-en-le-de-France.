@@ -50,7 +50,7 @@ Ces informations sont vérifiables sur la fiche officielle de l'entreprise : [An
 
 ## Plaquette de présentation
 
-Téléchargez notre plaquette de présentation au format PDF (environ 380 Ko) : [Plaquette M&B Rénovation (PDF)](/plaquette.pdf){:target="_blank" rel="noopener"}
+Téléchargez notre plaquette de présentation au format PDF (environ 310 Ko) : [Plaquette M&B Rénovation (PDF)](/plaquette.pdf){:target="_blank" rel="noopener"}
 
 ## Demander un devis
 
