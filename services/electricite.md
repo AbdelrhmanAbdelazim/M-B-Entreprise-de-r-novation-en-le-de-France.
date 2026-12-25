@@ -30,3 +30,9 @@ Dans un appartement occupé, nous pouvons organiser les travaux pièce par pièc
 ## Une finition propre
 
 Les saignées sont rebouchées et les murs préparés pour la peinture. À la fin du chantier, nous vous expliquons le fonctionnement du tableau et le repérage des circuits, afin que vous sachiez quel disjoncteur commande chaque pièce.
+
+## Situations fréquentes
+
+- [Panne électrique la nuit : dépannage 24h/24 et 7j/7](/fuite-panne-electrique-nuit-depannage-ile-de-france/)
+- [Logement classé F : que faire avant le 1er janvier 2028](/logement-classe-f-2028-ile-de-france/)
+- [PPT et DPE collectif en copropriété](/ppt-dpe-collectif-copropriete-ile-de-france/)

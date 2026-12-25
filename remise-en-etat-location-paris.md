@@ -7,6 +7,17 @@ description: "Agences et gestionnaires : peinture, sols, plomberie, électricit�
 permalink: /remise-en-etat-location-ile-de-france/
 redirect_from:
   - /remise-en-etat-location-paris/
+faq:
+  - q: "Combien de temps faut-il entre deux locataires ?"
+    a: "Cela dépend de l'ampleur : une remise en peinture et petites réparations se cale vite, une salle de bain ou des sols complets demandent un planning dédié. Le délai vous est annoncé avant le démarrage, avec le devis, pour le caler sur vos dates d'état des lieux de sortie et d'entrée."
+  - q: "Travaillez-vous pour les agences et les gestionnaires ?"
+    a: "Oui : devis détaillé sous 48h, planning annoncé avant le démarrage et compte rendu photos à la livraison, prêt à transmettre au propriétaire. Un seul interlocuteur coordonne tous les corps d'état."
+  - q: "Mon logement est classé F : que faire entre deux locations ?"
+    a: "C'est le bon moment pour les travaux intérieurs : isolation par doublage, ventilation, reprise des réseaux puis finitions, avant la remise en location. En métropole, un logement classé F ne pourra plus faire l'objet d'un nouveau bail à partir du 1er janvier 2028."
+  - q: "Le devis est-il gratuit ?"
+    a: "Oui : visite technique offerte, devis gratuit et détaillé sous 48h après la visite, poste par poste, sans engagement."
+  - q: "Intervenez-vous en urgence entre deux locations ?"
+    a: "Oui, notre dépannage est disponible 24h/24 et 7j/7 dans toute l'Île-de-France, par exemple pour une fuite découverte à l'état des lieux de sortie."
 ---
 {%- assign c = site.company -%}
 
@@ -22,6 +33,24 @@ Visite technique offerte, devis gratuit et détaillé sous 48h, un seul interloc
 - Peinture, sols, plomberie, électricité, carrelage, menuiserie.
 - Devis détaillé sous 48h, planning annoncé avant le démarrage.
 - Compte rendu photos à la livraison, prêt à transmettre au propriétaire.
+
+## Délais et organisation entre deux locataires
+
+Le temps entre l'état des lieux de sortie et la remise des clés au nouveau locataire est le vrai enjeu : chaque semaine de vacance coûte un loyer. Nous organisons donc le chantier en un seul passage coordonné :
+
+1. **Visite dès la sortie du locataire** (ou avant, avec son accord) : relevé pièce par pièce, photos de l'existant.
+2. **Devis gratuit et détaillé sous 48h**, poste par poste, avec le planning annoncé avant le démarrage.
+3. **Travaux enchaînés sans attente entre métiers** : [plomberie](/services/plomberie/) et [électricité](/services/electricite/) d'abord, puis [plâtrerie](/services/platrerie/), [carrelage](/services/carrelage/), [sols](/services/sols/) et [peinture](/services/peinture/) en finition.
+4. **Compte rendu photos à la livraison**, prêt à transmettre au propriétaire ou à joindre au dossier de location.
+
+## Ce que nous vérifions pièce par pièce
+
+- **Cuisine et salle de bain** : joints, robinetterie, évacuations, étanchéité autour de la douche ou de la baignoire.
+- **Électricité** : tableau, prises, éclairage, ventilation des pièces humides.
+- **Murs, plafonds et sols** : reprises, peinture, parquet ou revêtement à remplacer.
+- **Menuiserie** : portes, placards et petites réparations qui font la première impression lors des visites.
+
+Si le logement est [classé F au DPE](/logement-classe-f-2028-ile-de-france/), la période entre deux locations est le moment le plus simple pour les travaux intérieurs avant l'échéance du 1er janvier 2028. Et en cas de fuite découverte à la sortie du locataire, notre [dépannage 24h/24 et 7j/7](/fuite-panne-electrique-nuit-depannage-ile-de-france/) intervient aussi la nuit et le week-end.
 
 ## Payez au rythme de l'avancement de votre chantier
 

@@ -30,3 +30,9 @@ Dans une pièce d'eau, ce qui se trouve derrière le carrelage compte autant que
 Une salle de bains réunit plusieurs métiers : plomberie, électricité, plâtrerie, carrelage et peinture. Avec M&B Rénovation, ces étapes sont coordonnées par un seul interlocuteur, ce qui simplifie l'organisation et évite les délais d'attente entre intervenants.
 
 Nous vous aidons aussi à choisir les équipements adaptés à la taille de la pièce et à vos usages, puis nous les posons et les raccordons. À la livraison, chaque arrivée et chaque évacuation est testée.
+
+## Situations fréquentes
+
+- [Fuite d'eau la nuit : dépannage 24h/24 et 7j/7](/fuite-panne-electrique-nuit-depannage-ile-de-france/)
+- [Salle de bain senior : douche sécurisée et MaPrimeAdapt'](/salle-de-bain-senior-maprimeadapt-ile-de-france/)
+- [Remise en état entre deux locataires](/remise-en-etat-location-ile-de-france/)
