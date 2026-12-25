@@ -22,6 +22,10 @@ faq:
     a: "Les gravats sont descendus en sacs, au fur et à mesure, en protégeant l'escalier et les parties communes. Si un conteneur doit être posé sur la voie publique, une autorisation de la Ville de Paris est nécessaire : nous en tenons compte dans l'organisation du chantier."
   - q: "Peut-on rénover une salle de bain sans refaire tout l'appartement ?"
     a: "Oui. Une salle de bain se rénove seule : dépose, plomberie, électricité, étanchéité, carrelage et finitions. C'est l'un des chantiers que nous réalisons le plus souvent dans l'arrondissement."
+  - q: "Intervenez-vous la nuit à Paris 12e pour une fuite ou une panne ?"
+    a: "Oui : notre dépannage est disponible 24h/24 et 7j/7 dans toute l'Île-de-France. Notre siège est dans le 12e arrondissement, au 6 place Henri Frenay, ce qui facilite l'organisation des visites et du suivi. Envoyez des photos sur WhatsApp : premier diagnostic et prix annoncé avant l'intervention."
+  - q: "Quel est le délai pour un devis de rénovation à Paris 12e ?"
+    a: "La visite technique est offerte et le devis gratuit et détaillé est remis sous 48h après la visite, poste par poste, sans engagement."
 voisins: [paris-11, vincennes, saint-mande]
 ---
 ## Les logements du 12e arrondissement
@@ -31,3 +35,23 @@ Le 12e réunit des immeubles très différents. Autour de la Bastille, de la gar
 ## Les contraintes d'un chantier dans le 12e
 
 La plupart des appartements sont en copropriété : il faut composer avec le règlement intérieur, les horaires autorisés et le respect des voisins. Beaucoup d'immeubles anciens n'ont pas d'ascenseur ou un ascenseur très petit, ce qui demande d'organiser la livraison des matériaux et l'évacuation des déchets. Le stationnement est limité et souvent payant : nous planifions les livraisons pour limiter l'encombrement de la rue. Être installés dans le 12e nous permet d'intervenir rapidement pour une visite ou un suivi de chantier.
+
+## Quartiers du 12e où nous intervenons
+
+Notre siège est au 6 place Henri Frenay, dans le 12e arrondissement — c'est notre quartier, mais nous intervenons dans toute l'Île-de-France. Dans le 12e, nous travaillons notamment :
+
+- **Quinze-Vingts et gare de Lyon** : immeubles haussmanniens, parquets anciens et moulures à conserver, électricité et plomberie souvent à reprendre entièrement.
+- **Bel-Air et Picpus** : mélange d'immeubles anciens et de résidences, salles de bain étroites à transformer, cuisines à ouvrir sur le séjour quand la structure le permet.
+- **Bercy** : résidences plus récentes, modernisation de cuisine ou de salle de bain, sols et peinture.
+- **Porte Dorée et boulevards des Maréchaux** : immeubles en brique des années 1920-1930, surfaces compactes où chaque rangement compte.
+
+## Demandes fréquentes dans le 12e
+
+- **Salle de bain** : remplacement d'une baignoire par une douche, y compris [douche sécurisée pour senior](/salle-de-bain-senior-maprimeadapt-ile-de-france/).
+- **Logement classé F** : les bailleurs du 12e préparent l'échéance du 1er janvier 2028 — voyez [que faire avant 2028](/logement-classe-f-2028-ile-de-france/).
+- **Copropriété** : lots du [plan pluriannuel de travaux (PPT)](/ppt-dpe-collectif-copropriete-ile-de-france/) et petits travaux des parties communes, devis présentable en assemblée générale.
+- **Urgence** : [fuite ou panne électrique la nuit](/fuite-panne-electrique-nuit-depannage-ile-de-france/), dépannage 24h/24 et 7j/7.
+
+<p><a class="btn-cta" href="https://tally.so/r/jeMQ44?utm_source=site&utm_medium=page&utm_campaign=ville-paris-12" target="_blank" rel="noopener">Demander un devis gratuit à Paris 12e</a></p>
+
+Visite technique offerte, devis gratuit et détaillé sous 48h, un seul interlocuteur. Assurance décennale et garanties professionnelles.

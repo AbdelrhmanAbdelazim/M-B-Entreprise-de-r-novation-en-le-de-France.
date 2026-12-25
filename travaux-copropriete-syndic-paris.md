@@ -46,3 +46,7 @@ Nous intervenons dans toute l'Île-de-France : Paris (75), Hauts-de-Seine (92), 
 - [Réparation après sinistre](/reparation-apres-sinistre-ile-de-france/)
 - [Rénovation complète](/services/renovation-complete/) · [Zones d'intervention](/zones-intervention/) · [Nos réalisations](/realisations/)
 
+
+## Plan pluriannuel de travaux (PPT)
+
+Votre copropriété a voté ou prépare son [plan pluriannuel de travaux (PPT) après le DPE collectif](/ppt-dpe-collectif-copropriete-ile-de-france/) ? Nous chiffrons les lots de nos corps d'état — parties communes, plomberie, électricité, peinture, sols, menuiserie — avec un devis détaillé présentable en assemblée générale.

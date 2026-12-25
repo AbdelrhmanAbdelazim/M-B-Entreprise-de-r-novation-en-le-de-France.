@@ -45,6 +45,13 @@
         </header>
         <article class="container container--narrow prose">
             {{ content }}
+            {%- if page.faq and page.layout != "ville" %}
+            <h2>Questions fréquentes</h2>
+            {%- for f in page.faq %}
+            <h3>{{ f.q }}</h3>
+            <p>{{ f.a }}</p>
+            {%- endfor %}
+            {%- endif %}
         </article>
     </main>
 {%- endif %}
